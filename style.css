@@ -1,0 +1,181 @@
+/* General body */ 
+body
+ { 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  margin: 0; 
+  background: #f9f9fc; 
+  color: #333; } 
+  /* Navbar */ /* Navigation Bar */ /* Navigation Bar */ 
+  .navbar 
+  { 
+    background: #000; /* Black */ 
+    color: white; 
+    padding: 15px 40px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+  } 
+  .navbar .logo 
+  { 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: white; 
+    text-decoration: none; 
+  } 
+  .navbar ul 
+  { 
+    list-style: none; /* Remove bullets */ 
+    display: flex; 
+    margin: 0; 
+    padding: 0; 
+  } 
+  .navbar ul li 
+  { 
+    margin-left: 25px; 
+  } 
+  .navbar ul li a 
+  { 
+    color: white; /* White text */ 
+    text-decoration: none; 
+    font-weight: 500; 
+    transition: color 0.3s ease; 
+  } 
+  .navbar ul li a:hover 
+  { color: #ffcc00; /* Golden on hover */ 
+  } 
+  /* Hero Section */ 
+  .hero 
+  { 
+    background: linear-gradient(135deg, #89f7fe, #66a6ff); 
+    color: #0a1f44; 
+    text-align: center; 
+    padding: 40px 15px; 
+    border-bottom: 4px solid #2a5298; 
+  } 
+  .hero h1 
+  { 
+    font-size: 32px; 
+    margin: 15px 0 10px; 
+  } 
+  .hero p 
+  { 
+    font-size: 17px; 
+    margin: 0; 
+    color: #2c3e50;
+   }
+    /* Container */ 
+    .container 
+    { 
+      max-width: 850px; 
+      margin: 25px auto; 
+      background: #fff; 
+      padding: 25px; 
+      border-radius: 12px; 
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12); 
+      border-left: 6px solid #2a5298; 
+    } 
+    /* Title */ 
+    .container h2 
+    {
+      font-size: 22px; 
+      margin-bottom: 12px; 
+      display: flex; 
+      align-items: center; 
+      gap: 10px; color: #1e3c72; 
+    } 
+    /* Textarea */ 
+    textarea 
+    { 
+      width: 100%; 
+      height: 170px; 
+      padding: 12px; 
+      border: 1.5px solid #d3d3d3; 
+      border-radius: 8px; 
+      margin-bottom: 15px; 
+      resize: none; 
+      font-size: 15px; 
+      background: #fefefe; 
+      transition: border 0.3s; 
+    } 
+    textarea:focus 
+    { 
+      border-color: #2a5298; 
+      outline: none; 
+    } 
+    /* Input & Buttons */ 
+    .input-section 
+    { 
+      display: flex; 
+      gap: 10px; 
+    } 
+    input[type="text"] 
+    { 
+      flex: 1; 
+      padding: 12px; 
+      border: 1.5px solid #ccc; 
+      border-radius: 8px; 
+      font-size: 14px; 
+      transition: border 0.3s; 
+    } 
+    input[type="text"]:focus 
+    { border-color: #2a5298; 
+      outline: none; 
+    } 
+    button 
+    { 
+      border: none; 
+      padding: 12px 22px; 
+      border-radius: 8px; 
+      font-size: 14px; 
+      cursor: pointer; 
+      font-weight: 600; 
+      transition: all 0.3s ease; 
+    }
+     /* Send button */ 
+     button.send 
+     { 
+      background: linear-gradient(135deg, #007bff, #0056b3); 
+      color: white; 
+     } 
+     button.send:hover 
+     { 
+      background: linear-gradient(135deg, #0056b3, #00408d); 
+      transform: scale(1.05); 
+     } 
+     /* Speak button */ 
+     button.speak 
+     {
+      background: linear-gradient(135deg, #28a745, #1e7e34); 
+      color: white; 
+     } 
+     button.speak:hover 
+     { 
+      background: linear-gradient(135deg, #1e7e34, #155d27); 
+      transform: scale(1.05); 
+    } 
+    /* ========================= */ /* History Table Styling */ /* ========================= */ 
+    table 
+    { 
+      width: 100%; 
+      border-collapse: collapse; 
+      margin-top: 20px; 
+      background: white; 
+      border-radius: 8px; 
+      overflow: hidden; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    } 
+    table th, table td 
+    { 
+      padding: 12px 15px; 
+      border-bottom: 1px solid #ddd; 
+      text-align: left; 
+    } 
+    table th 
+    { 
+      background: #000; 
+      color: white; 
+    } 
+    table tr:hover 
+    { 
+      background: #f1f1f1; 
+    }
